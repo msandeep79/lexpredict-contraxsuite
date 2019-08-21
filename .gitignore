@@ -80,7 +80,6 @@ celerybeat-schedule
 *.sage.py
 
 # dotenv
-.env
 
 # virtualenv
 .venv
@@ -115,3 +114,5 @@ docker/deploy/dependencies/*.zip*
 .DS_Store
 
 
+config.bat
+node_modules
